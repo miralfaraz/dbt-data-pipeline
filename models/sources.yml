@@ -1,0 +1,8 @@
+version: 2
+sources:
+  - name: raw_medtruly
+    database: dbt-data-pipeline
+    schema: raw_medtruly
+    tables:
+      - name: raw_clinics_medtruly
+        description: 'Raw clinics data from Medtruly'
