@@ -1,0 +1,6 @@
+# dbt generated files
+logs/
+target/
+dbt_packages/
+keys/
+dbt_internal_packages/

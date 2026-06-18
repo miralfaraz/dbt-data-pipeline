@@ -1,0 +1,12 @@
+dbt_data_pipeline:
+  target: dev
+  outputs:
+    dev:
+      type: bigquery
+      method: service-account
+      project: dbt-data-pipeline
+      dataset: default_dataset
+      threads: 16
+      keyfile: "C:/Users/Admin/dbt-data-pipeline/keys/dbt-data-pipeline-beba51c1c7d1.json"
+      location: eu
+
